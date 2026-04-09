@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas class="webgl"></canvas>
+
+    <div id="aboutPopup" class="popup hidden">
+      <div class="popup-content">
+        <button id="closePopup" aria-label="Close popup">×</button>
+        <span class="popup-tag">About Me</span>
+        <h2>Hi, I'm Ali</h2>
+        <p>
+          I'm a junior full-stack developer who enjoys building interactive 3D
+          experiences with Three.js and creating clean, user-friendly web
+          interfaces.
+        </p>
+      </div>
+    </div>
+
+    <div id="projectsPanel" class="panel hidden">
+      <div class="panel-content">
+        <button
+          id="closeProjects"
+          class="close-btn"
+          aria-label="Close projects"
+        >
+          ×
+        </button>
+
+        <div class="panel-header">
+          <span class="panel-tag">Selected Work</span>
+          <h2>Projects</h2>
+        </div>
+
+        <ul class="project-list">
+          <li class="project-item">
+            <a href="https://alijs.netlify.app/" target="_blank">
+              <h3>laptop portfolio</h3>
+              <p>Interactive 3D portfolio experiment.</p>
+            </a>
+          </li>
+
+          <li class="project-item">
+            <a href="https://foods-paradise.netlify.app/" target="_blank">
+              <h3>world kitchen</h3>
+              <p>MERN stact projects</p>
+            </a>
+          </li>
+
+          <li class="project-item">
+            <a href="https://jaminggsspotify.surge.sh/" target="_blank">
+              <h3>spotify</h3>
+              <p>Modern frontend design and development project.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
