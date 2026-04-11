@@ -3,7 +3,7 @@
 An interactive 3D portfolio built with Three.js where users can explore a stylized isometric room and interact with different sections such as **About**, **Projects**, **GitHub**, and **LinkedIn**.
 ## 🌐 Portfolio
 Check out my portfolio here: [My Portfolio](## 🌐 Portfolio
-Check out my portfolio here: [My Portfolio](https://your-portfolio-link.com))
+Check out my portfolio here: [My Portfolio](https://alijs3d2.netlify.app/))
 
 ---
 
